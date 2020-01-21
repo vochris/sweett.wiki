@@ -30,6 +30,8 @@
 | Actual Time     | Date      | not null, indexed, unique |
 | Expected Time   | Date      | not null, indexed, unique |
 | date            | Date      | not null                  |
+| category_id            | Date      | not null                  |
+| goal_id           | Date      | not null                  |
 
 ## `Goals`
 
