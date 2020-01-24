@@ -17,7 +17,7 @@
 * **Herman Xie** - Finish working on splash page
 
 ## Day 3 (01/23/20)
-* **Chris Vo** -
+* **Chris Vo** - Assist team members on fixing bugs and prepared more wireframes
 * **Han Kim** - Begin working on UI for Leetcode category
-* **Brian Tran** - 
+* **Brian Tran** - Incorporate categories to dashboard
 * **Herman Xie** - Work on incoporating backend for Goals, Questions, and Attempts
